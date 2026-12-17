@@ -36,13 +36,6 @@ jobs:
           path: profile/top-langs.svg
           token: ${{ secrets.README_TOKEN }}
 
-      - name: Generate WakaTime card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: wakatime
-          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&locale=cn
-          path: profile/wakatime.svg
-          token: ${{ secrets.README_TOKEN }}
       - name: Push Cards
         run: |
           git config user.name "github-actions[bot]"
