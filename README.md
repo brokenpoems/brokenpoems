@@ -3,11 +3,9 @@
 - 🌱 I’m currently learning cpp php cs ts and so on
 - 🤔 I’m looking for help with My Broken English
 
-![my github stats](./profile/stats.svg)
-
-[![Readme Card](./profile/pin-readme-tools-github-readme-stats.svg)](https://github.com/brokenpoems/Typecho-AdminHitokoto)
-
-[![Top Langs](./profile/top-langs.svg)]()
+![Stats](./profile/stats.svg)
+![WakaTime](./profile/wakatime.svg)
+![Top Langs](./profile/top-langs.svg)
 
 <!--
 **brokenpoems/brokenpoems** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
