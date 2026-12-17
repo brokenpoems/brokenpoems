@@ -32,7 +32,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&langs_count=6&size_weight=0&count_weight=1&layout=compact&theme=tokyonight&locale=cn
+          options: username=${{ github.repository_owner }}&langs_count=6&size_weight=0&count_weight=1&layout=compact&theme=tokyonight&locale=cn&hide_border=true
           path: profile/top-langs.svg
           token: ${{ secrets.README_TOKEN }}
 
