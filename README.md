@@ -4,11 +4,9 @@
 - 🤔 I’m looking for help with My Broken English
 
 ![Stats](./profile/stats.svg)
-![WakaTime](./profile/wakatime.svg)
 ![Top Langs](./profile/top-langs.svg)
 
 <!--
-**brokenpoems/brokenpoems** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 
 Here are some ideas to get you started:
